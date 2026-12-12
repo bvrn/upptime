@@ -1,7 +1,7 @@
 url: https://grafana.bvrn.de/api/health
 status: up
 code: 200
-responseTime: 342
-lastUpdated: 2026-12-11T11:53:05.790Z
+responseTime: 478
+lastUpdated: 2026-12-12T12:03:49.569Z
 startTime: 2025-02-02T21:08:14.461Z
 generator: Upptime <https://github.com/upptime/upptime>
