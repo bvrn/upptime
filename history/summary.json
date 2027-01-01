@@ -13,8 +13,8 @@
     "time": 2615,
     "timeDay": 2940,
     "timeWeek": 3210,
-    "timeMonth": 3009,
-    "timeYear": 2442,
+    "timeMonth": 2960,
+    "timeYear": 2446,
     "dailyMinutesDown": {
       "2026-01-09": 20,
       "2026-01-15": 118,
@@ -96,8 +96,8 @@
     "time": 1123,
     "timeDay": 1361,
     "timeWeek": 1316,
-    "timeMonth": 1271,
-    "timeYear": 1171,
+    "timeMonth": 1260,
+    "timeYear": 1172,
     "dailyMinutesDown": {}
   },
   {
@@ -106,18 +106,18 @@
     "icon": "https://www.keycloak.org/resources/images/icon.svg",
     "slug": "sso-legacy",
     "status": "down",
-    "uptime": "51.40%",
+    "uptime": "51.28%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "51.40%",
+    "uptimeYear": "51.28%",
     "time": 518,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 518,
     "dailyMinutesDown": {
-      "2027-01-01": 297,
+      "2027-01-01": 1410,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -304,7 +304,7 @@
     "time": 403,
     "timeDay": 473,
     "timeWeek": 492,
-    "timeMonth": 490,
+    "timeMonth": 487,
     "timeYear": 403,
     "dailyMinutesDown": {}
   },
@@ -313,17 +313,17 @@
     "url": "https://grafana.bvrn.de/api/health",
     "icon": "https://raw.githubusercontent.com/grafana/grafana/refs/heads/main/public/img/grafana_icon.svg",
     "slug": "monitoring",
-    "status": "down",
-    "uptime": "82.63%",
-    "uptimeDay": "90.21%",
-    "uptimeWeek": "98.60%",
-    "uptimeMonth": "99.68%",
-    "uptimeYear": "67.96%",
+    "status": "up",
+    "uptime": "82.54%",
+    "uptimeDay": "12.91%",
+    "uptimeWeek": "87.56%",
+    "uptimeMonth": "97.14%",
+    "uptimeYear": "67.74%",
     "time": 699,
-    "timeDay": 0,
-    "timeWeek": 489,
-    "timeMonth": 498,
-    "timeYear": 581,
+    "timeDay": 652,
+    "timeWeek": 512,
+    "timeMonth": 502,
+    "timeYear": 580,
     "dailyMinutesDown": {
       "2026-02-22": 9,
       "2026-02-21": 120,
@@ -450,7 +450,7 @@
       "2026-11-15": 1440,
       "2026-11-14": 1440,
       "2026-11-13": 511,
-      "2027-01-01": 141
+      "2027-01-01": 1254
     }
   },
   {
@@ -467,7 +467,7 @@
     "time": 1023,
     "timeDay": 1102,
     "timeWeek": 1159,
-    "timeMonth": 1152,
+    "timeMonth": 1146,
     "timeYear": 1065,
     "dailyMinutesDown": {}
   },
@@ -485,7 +485,7 @@
     "time": 756,
     "timeDay": 699,
     "timeWeek": 757,
-    "timeMonth": 760,
+    "timeMonth": 757,
     "timeYear": 754,
     "dailyMinutesDown": {}
   }
